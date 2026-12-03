@@ -25,6 +25,7 @@ def initialize_master_password():
                                   [sg.Submit()]]
     window = sg.Window('ZeroWord', password_initialization_layout)
     event, values = window.read(close=True)
+    password = None
     if event == "Submit":
         password = values['-MASTERPASS_INIT-']
     if password is None:

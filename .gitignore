@@ -224,3 +224,4 @@ master_password.txt
 vault_kdf_salt.bin
 vault_nonce.bin
 vault.bin
+*.vsidx
