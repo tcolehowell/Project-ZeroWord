@@ -135,6 +135,7 @@ def add_password_entry(entry: dict, master_password: str):
 
 
 def edit_password_entry(master_password: str, entry_to_edit: dict):
+    new_entry = entry_to_edit
     vault_data = json.loads(unlock_vault(master_password))
     for entry in vault_data:
         if entry == entry_to_edit:
